@@ -45,12 +45,12 @@ Total: **6,614** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-11 | 1 | 0 | 0 | 0 | 0 | 20 |
-| last180d | 2026-06-13 | 1 | 1 | 0 | 0 | 0 | 21 |
-| 360d | 2025-12-15 | 3 | 1 | 0 | 0 | 0 | 32 |
-| last720d | 2024-12-20 | 6 | 5 | 0 | 0 | 0 | 78 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-12 | 1 | 0 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-14 | 1 | 1 | 0 | 0 | 0 | 21 |
+| 360d | 2025-12-16 | 3 | 1 | 0 | 0 | 0 | 32 |
+| last720d | 2024-12-21 | 6 | 5 | 0 | 0 | 0 | 78 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for eddy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:44:45Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:34:11Z._
