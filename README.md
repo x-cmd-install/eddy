@@ -30,7 +30,7 @@ Total: **6,614** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.1` (2026-09-27)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-16
 - **Assets in release**: 7
 
 ## Popularity
@@ -39,18 +39,18 @@ Total: **6,614** lines of code across **42** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 5 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 0 · **Commits**: 256
+- **Releases**: 27 · **Merged PRs**: 5 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 0 · **Commits**: 257
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-17 | 1 | 0 | 0 | 0 | 0 | 20 |
-| last180d | 2026-06-19 | 1 | 1 | 0 | 0 | 0 | 21 |
-| 360d | 2025-12-21 | 3 | 1 | 0 | 0 | 0 | 32 |
-| last720d | 2024-12-26 | 6 | 5 | 0 | 0 | 0 | 78 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-18 | 1 | 0 | 0 | 0 | 0 | 21 |
+| last180d | 2026-06-20 | 1 | 1 | 0 | 0 | 0 | 22 |
+| 360d | 2025-12-22 | 3 | 1 | 0 | 0 | 0 | 33 |
+| last720d | 2024-12-27 | 6 | 5 | 0 | 0 | 0 | 79 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for eddy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:59:11Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:59:58Z._
