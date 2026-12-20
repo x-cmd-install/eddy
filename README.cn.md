@@ -45,12 +45,12 @@ x install eddy
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-20 | 1 | 0 | 0 | 0 | 0 | 21 |
-| last180d | 2026-06-22 | 1 | 1 | 0 | 0 | 0 | 22 |
-| 360d | 2025-12-24 | 3 | 1 | 0 | 0 | 0 | 33 |
-| last720d | 2024-12-29 | 6 | 5 | 0 | 0 | 0 | 79 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-21 | 1 | 0 | 0 | 0 | 0 | 18 |
+| last180d | 2026-06-23 | 1 | 1 | 0 | 0 | 0 | 22 |
+| 360d | 2025-12-25 | 3 | 1 | 0 | 0 | 0 | 33 |
+| last720d | 2024-12-30 | 6 | 5 | 0 | 0 | 0 | 79 |
 
 ## Release 资产
 
@@ -64,14 +64,6 @@ x install eddy
 | [eddy-v1.6.1-windows-amd64.zip](https://github.com/70sh1/eddy/releases/download/v1.6.1/eddy-v1.6.1-windows-amd64.zip) | 2.0 MiB | `native/win/x64` |
 | [eddy-v1.6.1-windows-arm64.zip](https://github.com/70sh1/eddy/releases/download/v1.6.1/eddy-v1.6.1-windows-arm64.zip) | 1.8 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/eddy) 上共有 **8** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `3.7.1` | ✅ latest |
-
 ## 改进这些数据
 
 eddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `eddy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -81,4 +73,4 @@ eddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:40:59Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:34:54Z._
