@@ -45,12 +45,12 @@ Total: **6,711** lines of code across **43** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-25 | 1 | 0 | 0 | 0 | 0 | 23 |
-| last180d | 2026-06-27 | 1 | 1 | 0 | 0 | 0 | 27 |
-| 360d | 2025-12-29 | 3 | 1 | 0 | 0 | 0 | 38 |
-| last720d | 2025-01-03 | 6 | 4 | 0 | 0 | 0 | 84 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-26 | 1 | 0 | 0 | 0 | 0 | 23 |
+| last180d | 2026-06-28 | 1 | 1 | 0 | 0 | 0 | 27 |
+| 360d | 2025-12-30 | 3 | 1 | 0 | 0 | 0 | 38 |
+| last720d | 2025-01-04 | 6 | 4 | 0 | 0 | 0 | 78 |
 
 ## Release assets
 
@@ -64,6 +64,14 @@ Total: **6,711** lines of code across **43** files in the top 5 languages.
 | [eddy-v1.6.1-windows-amd64.zip](https://github.com/70sh1/eddy/releases/download/v1.6.1/eddy-v1.6.1-windows-amd64.zip) | 2.0 MiB | `native/win/x64` |
 | [eddy-v1.6.1-windows-arm64.zip](https://github.com/70sh1/eddy/releases/download/v1.6.1/eddy-v1.6.1-windows-arm64.zip) | 1.8 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/eddy). **4** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `3.7.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for eddy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eddy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +81,4 @@ Install metadata for eddy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:15Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:45Z._
