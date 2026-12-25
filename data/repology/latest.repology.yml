@@ -87,3 +87,15 @@
     - koslambrou@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: vaur
+  srcname: eddy
+  binname: eddy
+  visiblename: eddy
+  version: 1.5.2
+  origversion: 1.5.2-1
+  status: outdated
+  summary: Simple & fast CLI file encryption tool
+  maintainers:
+    - giannipapetti@aur
+  licenses:
+    - MIT
