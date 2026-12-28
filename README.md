@@ -14,13 +14,13 @@ x install eddy
 
 ## Code insight
 
-Total: **6,711** lines of code across **43** files in the top 5 languages.
+Total: **7,291** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,711 | 169 | 647 | 39 |
+| Go | 7,291 | 188 | 726 | 39 |
 | Markdown | 0 | 110 | 44 | 3 |
-| Text | 0 | 7,776 | 0 | 1 |
+| Text | 0 | 7,775 | 0 | 1 |
 
 ## Source
 
@@ -30,7 +30,7 @@ Total: **6,711** lines of code across **43** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.1` (2026-09-27)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-27
 - **Assets in release**: 7
 
 ## Popularity
@@ -39,18 +39,18 @@ Total: **6,711** lines of code across **43** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 5 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 0 · **Commits**: 262
+- **Releases**: 27 · **Merged PRs**: 5 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 0 · **Commits**: 268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 0 | 23 |
-| last180d | 2026-06-30 | 1 | 1 | 0 | 0 | 0 | 27 |
-| 360d | 2026-01-01 | 3 | 1 | 0 | 0 | 0 | 38 |
-| last720d | 2025-01-06 | 6 | 4 | 0 | 0 | 0 | 78 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 20 |
+| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 28 |
+| last180d | 2026-07-01 | 1 | 1 | 0 | 0 | 0 | 33 |
+| 360d | 2026-01-02 | 3 | 1 | 0 | 0 | 0 | 44 |
+| last720d | 2025-01-07 | 6 | 4 | 0 | 0 | 0 | 81 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for eddy lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:40:28Z._
